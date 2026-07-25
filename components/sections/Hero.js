@@ -19,7 +19,7 @@ const itemVariants = {
 
 export function Hero() {
   return (
-    <section className="relative w-full min-h-[600px] md:min-h-[700px] h-[85vh] overflow-hidden">
+    <section className="relative w-full min-h-[600px] md:min-h-[700px] h-[85vh] overflow-hidden pb-24 md:pb-12">
       <motion.img
         initial={{ scale: 1.1 }}
         animate={{ scale: 1 }}

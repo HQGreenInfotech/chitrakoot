@@ -13,8 +13,8 @@ const images = [
     alt: "Children smiling at school",
   },
   {
-    src: "https://images.unsplash.com/photo-1596704017254-9b121068fb31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=600",
-    alt: "Gaushala and animal care",
+    src: "https://images.unsplash.com/photo-1565514160046-79d8ca6510b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=600",
+    alt: "Financial support",
   },
   {
     src: "https://images.unsplash.com/photo-1623593869856-391df37c1cd4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODc2NDd8MHwxfHNlYXJjaHwxfHxydXJhbCUyMGluZGlhJTIwZGFpbHklMjBsaWZlJTIwZG9jdW1lbnRhcnl8ZW58MXwyfHx8MTc4NDQ4ODI1N3ww&ixlib=rb-4.1.0&q=80&w=600",

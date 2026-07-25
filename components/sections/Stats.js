@@ -42,7 +42,7 @@ export function Stats() {
       whileInView={{ y: 0, opacity: 1 }}
       viewport={{ once: true, margin: "-100px" }}
       transition={{ duration: 0.7, ease: "easeOut" }}
-      className="relative z-10 -mt-16 md:-mt-24 px-6 md:px-12 max-w-[1400px] mx-auto w-full"
+      className="relative z-10 -mt-10 md:-mt-24 px-6 md:px-12 max-w-[1400px] mx-auto w-full"
     >
       <Card className="shadow-[0_20px_50px_-20px_rgba(232,121,43,0.35)] rounded-2xl bg-[#FAF7F2] border-[#E8DFD3] border-0 border-solid p-6 md:p-8">
         <CardContent className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 p-0 items-center gap-6 sm:gap-8 lg:gap-0 lg:divide-x border-[#E8DFD3]">

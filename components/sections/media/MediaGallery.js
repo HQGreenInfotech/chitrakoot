@@ -32,7 +32,7 @@ const images = [
     category: "Social Welfare"
   },
   {
-    src: "https://images.unsplash.com/photo-1538356111053-748a48e1acb8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODc2NDd8MHwxfHNlYXJjaHwxfHx3YXRlciUyMHB1bXAlMjB2aWxsYWdlJTIwaW5kaWF8ZW58MXwwfHx8MTc4NDQ4ODI1N3ww&ixlib=rb-4.1.0&q=80&w=800",
+    src: "https://images.unsplash.com/photo-1565514160046-79d8ca6510b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixlib=rb-4.1.0&q=80&w=800",
     alt: "Safe drinking water setup",
     category: "Community"
   },
@@ -60,7 +60,7 @@ export function MediaGallery() {
     <section className="px-6 md:px-12 py-12 md:py-20 max-w-[1400px] mx-auto w-full">
       <div className="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
         {images.map((img, index) => (
-          <motion.div 
+          <motion.div
             key={index}
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -68,7 +68,7 @@ export function MediaGallery() {
             transition={{ duration: 0.5, delay: (index % 3) * 0.1 }}
             className="break-inside-avoid"
           >
-            <div 
+            <div
               className="relative group rounded-2xl overflow-hidden cursor-pointer shadow-sm"
               onClick={() => setSelectedImage(img)}
             >
@@ -97,7 +97,7 @@ export function MediaGallery() {
             className="fixed inset-0 z-[100] bg-black/90 flex items-center justify-center p-4 md:p-8 backdrop-blur-sm"
             onClick={() => setSelectedImage(null)}
           >
-            <button 
+            <button
               className="absolute top-6 right-6 text-white/70 hover:text-white bg-white/10 hover:bg-white/20 p-2 rounded-full transition-colors"
               onClick={(e) => {
                 e.stopPropagation();
