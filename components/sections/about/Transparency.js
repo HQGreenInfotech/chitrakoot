@@ -30,46 +30,96 @@ export function Transparency() {
                 Registered & Transparent
               </h3>
             </motion.div>
-            <motion.p variants={itemVariants} className="text-[#FAF7F2]/70 text-sm md:text-base leading-5 md:leading-6 mt-2">
-              Integrity is the cornerstone of our work. We maintain complete financial transparency to ensure every contribution translates into tangible grassroots impact.
+            <motion.p variants={itemVariants} className="text-[#FAF7F2]/70 text-sm md:text-base leading-5 md:leading-6 mt-2 max-w-3xl">
+              Integrity is the cornerstone of our work. We maintain complete financial transparency and hold valid registrations to ensure every contribution translates into tangible grassroots impact.
             </motion.p>
           </CardHeader>
-          <CardContent className="grid grid-cols-1 md:grid-cols-3 p-0 gap-6 md:gap-8 mt-2">
-            <motion.div variants={itemVariants} className="flex items-start gap-3">
-              <CheckCircle2 className="size-5 text-[#E8792B] mt-0.5" />
-              <div className="flex flex-col">
-                <span className="uppercase text-[#FAF7F2]/50 text-xs md:text-sm leading-4 tracking-wide">
-                  Trust Registration No.
-                </span>
-                <span className="font-semibold text-[#FAF7F2] text-base md:text-lg leading-6 mt-1">
-                  IV-01829 / 1998
+          <CardContent className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 p-0 gap-6 md:gap-8 mt-4">
+            
+            <motion.div variants={itemVariants} className="flex flex-col gap-1">
+              <div className="flex items-center gap-2 text-[#FAF7F2]/50">
+                <CheckCircle2 className="size-4 text-[#E8792B]" />
+                <span className="uppercase text-xs md:text-sm tracking-wide">
+                  Registration No
                 </span>
               </div>
+              <span className="font-semibold text-[#FAF7F2] text-base md:text-lg pl-6">
+                S- 27794 of 1995
+              </span>
             </motion.div>
-            
-            <motion.div variants={itemVariants} className="flex items-start gap-3">
-              <CheckCircle2 className="size-5 text-[#E8792B] mt-0.5" />
-              <div className="flex flex-col">
-                <span className="uppercase text-[#FAF7F2]/50 text-xs md:text-sm leading-4 tracking-wide">
-                  Year Established
-                </span>
-                <span className="font-semibold text-[#FAF7F2] text-base md:text-lg leading-6 mt-1">
-                  1998
+
+            <motion.div variants={itemVariants} className="flex flex-col gap-1">
+              <div className="flex items-center gap-2 text-[#FAF7F2]/50">
+                <CheckCircle2 className="size-4 text-[#E8792B]" />
+                <span className="uppercase text-xs md:text-sm tracking-wide">
+                  Type of NPO
                 </span>
               </div>
+              <span className="font-semibold text-[#FAF7F2] text-base md:text-lg pl-6">
+                Society
+              </span>
+            </motion.div>
+
+            <motion.div variants={itemVariants} className="flex flex-col gap-1">
+              <div className="flex items-center gap-2 text-[#FAF7F2]/50">
+                <CheckCircle2 className="size-4 text-[#E8792B]" />
+                <span className="uppercase text-xs md:text-sm tracking-wide">
+                  Date of Registration
+                </span>
+              </div>
+              <span className="font-semibold text-[#FAF7F2] text-base md:text-lg pl-6">
+                19-04-1995
+              </span>
+            </motion.div>
+
+            <motion.div variants={itemVariants} className="flex flex-col gap-1">
+              <div className="flex items-center gap-2 text-[#FAF7F2]/50">
+                <CheckCircle2 className="size-4 text-[#E8792B]" />
+                <span className="uppercase text-xs md:text-sm tracking-wide">
+                  Registered With
+                </span>
+              </div>
+              <span className="font-semibold text-[#FAF7F2] text-base md:text-lg pl-6">
+                Registrar of Societies
+              </span>
+            </motion.div>
+
+            <motion.div variants={itemVariants} className="flex flex-col gap-1">
+              <div className="flex items-center gap-2 text-[#FAF7F2]/50">
+                <CheckCircle2 className="size-4 text-[#E8792B]" />
+                <span className="uppercase text-xs md:text-sm tracking-wide">
+                  City & State
+                </span>
+              </div>
+              <span className="font-semibold text-[#FAF7F2] text-base md:text-lg pl-6">
+                Shahdara, Delhi
+              </span>
             </motion.div>
             
-            <motion.div variants={itemVariants} className="flex items-start gap-3">
-              <CheckCircle2 className="size-5 text-[#E8792B] mt-0.5" />
-              <div className="flex flex-col">
-                <span className="uppercase text-[#FAF7F2]/50 text-xs md:text-sm leading-4 tracking-wide">
+            <motion.div variants={itemVariants} className="flex flex-col gap-1">
+              <div className="flex items-center gap-2 text-[#FAF7F2]/50">
+                <CheckCircle2 className="size-4 text-[#E8792B]" />
+                <span className="uppercase text-xs md:text-sm tracking-wide">
+                  DARPAN ID
+                </span>
+              </div>
+              <span className="font-semibold text-[#FAF7F2] text-base md:text-lg pl-6">
+                DL/2022/0308929
+              </span>
+            </motion.div>
+
+            <motion.div variants={itemVariants} className="flex flex-col gap-1">
+              <div className="flex items-center gap-2 text-[#FAF7F2]/50">
+                <CheckCircle2 className="size-4 text-[#E8792B]" />
+                <span className="uppercase text-xs md:text-sm tracking-wide">
                   Tax Exemption (80G / 12A)
                 </span>
-                <span className="font-semibold text-[#FAF7F2] text-base md:text-lg leading-6 mt-1">
-                  Status Confirmed
-                </span>
               </div>
+              <span className="font-semibold text-[#FAF7F2] text-base md:text-lg pl-6">
+                Status Confirmed
+              </span>
             </motion.div>
+
           </CardContent>
         </Card>
       </motion.div>

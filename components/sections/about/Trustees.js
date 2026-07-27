@@ -1,32 +1,28 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { Award, BookOpen, Coins, Target } from "lucide-react";
 
 const trustees = [
   {
-    name: "Anil Chatterjee",
-    role: "Founder & Chairman",
-    image: "https://images.unsplash.com/photo-1778658585674-d29c1569be26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODc2NDd8MHwxfHNlYXJjaHwxfHxJbmRpYW4lMjBtYW4lMjBwb3J0cmFpdCUyMGVsZGVyJTIwc21pbGluZyUyMHJ1cmFsfGVufDF8Mnx8fDE3ODQ0ODgyNTd8MA&ixlib=rb-4.1.0&q=80&w=400",
+    name: "Dr. R.K Yadav",
+    role: "President",
+    icon: Award,
   },
   {
-    name: "Sumita Das",
+    name: "Mr. M.S. Rajpoot",
     role: "Secretary",
-    image: "https://images.unsplash.com/photo-1751660769801-43c0b1161c85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODc2NDd8MHwxfHNlYXJjaHwxfHxJbmRpYW4lMjB3b21hbiUyMHBvcnRyYWl0JTIwd2FybSUyMHNtaWxlJTIwdHJhZGl0aW9uYWx8ZW58MXwyfHx8MTc4NDQ4ODI1N3ww&ixlib=rb-4.1.0&q=80&w=400",
+    icon: BookOpen,
   },
   {
-    name: "Ramen Ghosh",
+    name: "Mr. Varun Bhardwaj",
     role: "Treasurer",
-    image: "https://images.unsplash.com/photo-1735882982157-76428cc107e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODc2NDd8MHwxfHNlYXJjaHwxfHxJbmRpYW4lMjBlbGRlcmx5JTIwbWFuJTIwcG9ydHJhaXQlMjBzcGVjdGFjbGVzfGVufDF8Mnx8fDE3ODQ0ODgyNTd8MA&ixlib=rb-4.1.0&q=80&w=400",
+    icon: Coins,
   },
   {
-    name: "Priya Mukherjee",
-    role: "Program Trustee",
-    image: "https://images.unsplash.com/photo-1772037848780-f4c456155b90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODc2NDd8MHwxfHNlYXJjaHwxfHxJbmRpYW4lMjBwcm9mZXNzaW9uYWwlMjB3b21hbiUyMHBvcnRyYWl0JTIwc2FyaXxlbnwxfDJ8fHwxNzg0NDg4MjU3fDA&ixlib=rb-4.1.0&q=80&w=400",
-  },
-  {
-    name: "Debashis Roy",
-    role: "Field Coordinator",
-    image: "https://images.unsplash.com/photo-1577976085628-ea1297582be9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODc2NDd8MHwxfHNlYXJjaHwxfHxJbmRpYW4lMjBtYW4lMjBwb3J0cmFpdCUyMGJlYXJkJTIwY29tbXVuaXR5JTIwbGVhZGVyfGVufDF8Mnx8fDE3ODQ0ODgyNTd8MA&ixlib=rb-4.1.0&q=80&w=400",
+    name: "Mr. Pallab Chaudhary",
+    role: "Program Director",
+    icon: Target,
   }
 ];
 
@@ -39,31 +35,35 @@ const containerVariants = {
 };
 
 const itemVariants = {
-  hidden: { y: 20, opacity: 0, scale: 0.9 },
-  visible: { y: 0, opacity: 1, scale: 1, transition: { duration: 0.5, ease: "easeOut" } },
+  hidden: { y: 30, opacity: 0 },
+  visible: { y: 0, opacity: 1, transition: { duration: 0.6, ease: "easeOut" } },
 };
 
 export function Trustees() {
   return (
-    <section className="flex px-6 md:px-12 py-10 md:py-16 flex-col items-center gap-8 max-w-[1400px] mx-auto w-full">
+    <section className="flex px-6 md:px-12 py-16 md:py-24 flex-col items-center gap-12 max-w-[1400px] mx-auto w-full relative">
+      {/* Decorative background blur */}
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[80%] h-[80%] bg-[#D4A054]/5 rounded-full blur-3xl -z-10 pointer-events-none" />
+      
       <motion.div 
-        initial={{ opacity: 0, y: 10 }}
+        initial={{ opacity: 0, y: 15 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
-        className="flex flex-col items-center gap-2"
+        transition={{ duration: 0.6 }}
+        className="flex flex-col items-center gap-3 text-center"
       >
-        <h2 className="font-serif font-semibold text-[#2E5339] text-3xl md:text-4xl leading-9 md:leading-10">
-          Our Trustees
+        <h2 className="font-serif font-semibold text-[#2E5339] text-4xl md:text-5xl tracking-tight">
+          Board of Trustees
         </h2>
-        <motion.span 
+        <motion.div 
           initial={{ width: 0 }}
-          whileInView={{ width: "3.5rem" }}
+          whileInView={{ width: "4rem" }}
           viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.2 }}
-          className="rounded-full bg-[#D4A054] h-0.5" 
+          transition={{ duration: 0.8, delay: 0.2 }}
+          className="rounded-full bg-[#D4A054] h-1" 
         />
-        <p className="text-[#2B2B2B]/60 text-sm leading-5 mt-1">
-          The visionaries and field experts driving our grassroots mission forward
+        <p className="text-[#2B2B2B]/70 text-base md:text-lg max-w-xl mt-2 leading-relaxed">
+          The dedicated leadership driving our grassroots mission forward with vision and integrity.
         </p>
       </motion.div>
       
@@ -72,30 +72,34 @@ export function Trustees() {
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, margin: "-50px" }}
-        className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6 md:gap-8 w-full"
+        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 w-full max-w-6xl"
       >
-        {trustees.map((trustee, index) => (
-          <motion.div key={index} variants={itemVariants} className="flex flex-col items-center gap-3">
+        {trustees.map((trustee, index) => {
+          const Icon = trustee.icon;
+          return (
             <motion.div 
-              whileHover={{ scale: 1.05 }}
-              className="size-28 md:size-32 ring-2 ring-[#D4A054]/60 rounded-full p-1 overflow-hidden"
+              key={index} 
+              variants={itemVariants}
+              whileHover={{ y: -5, transition: { duration: 0.2 } }}
+              className="group relative bg-white/80 backdrop-blur-sm border border-[#2E5339]/10 rounded-2xl p-8 flex flex-col items-center text-center shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_20px_40px_rgb(0,0,0,0.08)] transition-all overflow-hidden"
             >
-              <img
-                src={trustee.image}
-                alt={trustee.name}
-                className="object-cover rounded-full w-full h-full"
-              />
-            </motion.div>
-            <div className="flex flex-col items-center text-center">
-              <span className="font-semibold text-[#2B2B2B] text-sm md:text-base leading-5">
+              {/* Top border highlight */}
+              <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-[#2E5339] to-[#D4A054] opacity-80" />
+              
+              <div className="w-16 h-16 rounded-full bg-[#2E5339]/5 flex items-center justify-center mb-6 group-hover:scale-110 group-hover:bg-[#2E5339]/10 transition-all duration-500">
+                <Icon className="w-8 h-8 text-[#D4A054]" strokeWidth={1.5} />
+              </div>
+              
+              <h3 className="font-serif font-semibold text-[#2B2B2B] text-xl md:text-2xl mb-2">
                 {trustee.name}
-              </span>
-              <span className="text-[#2B2B2B]/55 text-xs md:text-sm leading-4 mt-0.5">
+              </h3>
+              
+              <span className="inline-block px-4 py-1.5 bg-[#2E5339]/5 text-[#2E5339] font-medium text-sm rounded-full">
                 {trustee.role}
               </span>
-            </div>
-          </motion.div>
-        ))}
+            </motion.div>
+          );
+        })}
       </motion.div>
     </section>
   );

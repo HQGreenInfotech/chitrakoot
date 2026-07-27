@@ -3,6 +3,7 @@ import { OurStory } from "@/components/sections/about/OurStory";
 import { MissionVision } from "@/components/sections/about/MissionVision";
 import { Trustees } from "@/components/sections/about/Trustees";
 import { Transparency } from "@/components/sections/about/Transparency";
+import { WorkingSectors } from "@/components/sections/about/WorkingSectors";
 import { CTA } from "@/components/sections/CTA";
 import { Divider } from "@/components/ui/Divider";
 
@@ -18,6 +19,7 @@ export default function AboutPage() {
       <OurStory />
       <Divider />
       <MissionVision />
+      <WorkingSectors />
       <Trustees />
       <Transparency />
       <Divider />

@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     question: "How do I make a large or CSR donation?",
-    answer: "For large individual gifts or CSR partnerships, please write to us at seva@chitrakootsamiti.org and our team will assist with documentation and impact reporting."
+    answer: "For large individual gifts or CSR partnerships, please write to us at chitrakutsewasamiti@gmail.com and our team will assist with documentation and impact reporting."
   },
   {
     question: "Is my personal and payment information safe?",
